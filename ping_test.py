@@ -50,7 +50,7 @@ def main():
 
 		elif choice == "3":
 			pingHost("129.21.3.17")
-.21.3.17")
+
 		elif choice == "4":
 			pingHost("www.google.com")
 
