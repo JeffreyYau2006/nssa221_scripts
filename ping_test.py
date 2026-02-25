@@ -2,6 +2,7 @@
 
 # sudo chmod 755
 # ./pingTest.py
+# for rocky linuxx
 import subprocess
 
 
@@ -14,9 +15,10 @@ def displayDefaultGateway():
 	for line in lines:
 		fields = line.split()
 		if len(fields) >= 3 and fields[0] == "default":
-    			return fields[2]
-
+			return fields[2]
+	
 	return "Error: Bum ahh default gateway cannot be gotten fr fr it's all horsed to meet you"
+			
 
 def pingHost(host):
 	subprocess.run(["ping", "-c", "4", host], stdout=subprocess.DEVNULL)
